@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# Your own settings (home/work stops); the shared template is config.example.toml
+config.toml
+
+# Secrets, never commit
+.env
+*.key
+id_*

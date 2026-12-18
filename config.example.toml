@@ -1,0 +1,36 @@
+# Copy to config.toml and put in your own stops.
+#
+# station   = stop name as on mvg.de, or its ID from:  python3 board.py find "Marienplatz"
+# lines     = which lines to show at that stop (leave out for all)
+# direction = part of the destination name, to pick the direction (leave out for both)
+# types     = optional: UBAHN, SBAHN, TRAM, BUS, REGIONAL_BUS (guessed from the line if left out)
+# name      = short label shown when you switch pages (keep it under ~12 characters)
+
+[settings]
+refresh_seconds = 60   # ask MVG once a minute per stop; it's an unofficial API, be gentle
+time_style = "countdown"   # "clock":     hour on top, departure minutes below   →  "U3→Moosach   15h" / "34+1  40  45"
+                       # "countdown": time on top, minutes until departure   →  "U3→Moosach 15:30" / "4'+1  10'  15'"
+
+[[stop]]
+name = "U-Bahn"
+station = "Marienplatz"
+lines = ["U3"]
+direction = "Moosach"
+
+[[stop]]
+name = "Tram"
+station = "Karlsplatz (Stachus)"
+lines = ["19"]
+direction = "Pasing"
+
+[[stop]]
+name = "Bus"
+station = "Marienplatz"
+lines = ["52"]
+direction = "Tierpark"
+
+[[stop]]
+name = "S-Bahn"
+station = "Marienplatz"
+lines = ["S1"]
+# no direction: show both ways
